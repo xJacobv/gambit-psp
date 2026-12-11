@@ -1,0 +1,6 @@
+build/
+*.o
+*.elf
+EBOOT.PBP
+PARAM.SFO
+save.dat
